@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Wed Nov 22 01:58:23 2023
+# Process ID: 5516
+# Current directory: C:/Users/ethan/OneDrive/code/verilog/lab5/FPGA/Q1/test/test.runs/synth_1
+# Command line: vivado.exe -log for_fpga.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source for_fpga.tcl
+# Log file: C:/Users/ethan/OneDrive/code/verilog/lab5/FPGA/Q1/test/test.runs/synth_1/for_fpga.vds
+# Journal file: C:/Users/ethan/OneDrive/code/verilog/lab5/FPGA/Q1/test/test.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source for_fpga.tcl -notrace

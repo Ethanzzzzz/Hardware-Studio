@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Sat Oct 21 23:19:31 2023
+# Process ID: 3152
+# Current directory: C:/Users/ethan/OneDrive/code/verilog/lab3/pingpong_counter/pingpong_counter.runs/synth_1
+# Command line: vivado.exe -log Parameterized_Ping_Pong_Counter.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source Parameterized_Ping_Pong_Counter.tcl
+# Log file: C:/Users/ethan/OneDrive/code/verilog/lab3/pingpong_counter/pingpong_counter.runs/synth_1/Parameterized_Ping_Pong_Counter.vds
+# Journal file: C:/Users/ethan/OneDrive/code/verilog/lab3/pingpong_counter/pingpong_counter.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source Parameterized_Ping_Pong_Counter.tcl -notrace

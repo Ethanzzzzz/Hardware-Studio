@@ -1,0 +1,526 @@
+$date
+	Mon Nov  6 02:28:44 2023
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module testbench $end
+$var wire 1 ! scan_out $end
+$var wire 1 " scan_in $end
+$var parameter 32 # cycle $end
+$var reg 1 $ clk $end
+$var reg 1 % rst_n $end
+$var reg 1 & scan_en $end
+$scope module test $end
+$var wire 1 $ clk $end
+$var wire 1 % rst_n $end
+$var wire 1 & scan_en $end
+$var wire 1 ! scan_out $end
+$var wire 1 " scan_in $end
+$scope module m1 $end
+$var wire 1 $ clk $end
+$var wire 1 % rst_n $end
+$var wire 1 ' temp1 $end
+$var wire 1 ( temp2 $end
+$var wire 1 ) temp3 $end
+$var wire 1 " out $end
+$var reg 8 * DFF [7:0] $end
+$upscope $end
+$scope module s1 $end
+$var wire 1 $ clk $end
+$var wire 1 % rst_n $end
+$var wire 1 & scan_en $end
+$var wire 1 " scan_in $end
+$var wire 1 ! scan_out $end
+$var wire 8 + p [7:0] $end
+$var wire 4 , b [3:0] $end
+$var wire 4 - a [3:0] $end
+$scope module s0 $end
+$var wire 1 $ clk $end
+$var wire 1 . data $end
+$var wire 1 % rst_n $end
+$var wire 1 & scan_en $end
+$var wire 1 / scan_in $end
+$var reg 1 0 out $end
+$upscope $end
+$scope module s1 $end
+$var wire 1 $ clk $end
+$var wire 1 1 data $end
+$var wire 1 % rst_n $end
+$var wire 1 & scan_en $end
+$var wire 1 2 scan_in $end
+$var reg 1 3 out $end
+$upscope $end
+$scope module s2 $end
+$var wire 1 $ clk $end
+$var wire 1 4 data $end
+$var wire 1 % rst_n $end
+$var wire 1 & scan_en $end
+$var wire 1 5 scan_in $end
+$var reg 1 6 out $end
+$upscope $end
+$scope module s3 $end
+$var wire 1 $ clk $end
+$var wire 1 7 data $end
+$var wire 1 % rst_n $end
+$var wire 1 & scan_en $end
+$var wire 1 8 scan_in $end
+$var reg 1 9 out $end
+$upscope $end
+$scope module s4 $end
+$var wire 1 $ clk $end
+$var wire 1 : data $end
+$var wire 1 % rst_n $end
+$var wire 1 & scan_en $end
+$var wire 1 ; scan_in $end
+$var reg 1 < out $end
+$upscope $end
+$scope module s5 $end
+$var wire 1 $ clk $end
+$var wire 1 = data $end
+$var wire 1 % rst_n $end
+$var wire 1 & scan_en $end
+$var wire 1 > scan_in $end
+$var reg 1 ? out $end
+$upscope $end
+$scope module s6 $end
+$var wire 1 $ clk $end
+$var wire 1 @ data $end
+$var wire 1 % rst_n $end
+$var wire 1 & scan_en $end
+$var wire 1 A scan_in $end
+$var reg 1 B out $end
+$upscope $end
+$scope module s7 $end
+$var wire 1 $ clk $end
+$var wire 1 C data $end
+$var wire 1 % rst_n $end
+$var wire 1 & scan_en $end
+$var wire 1 " scan_in $end
+$var reg 1 D out $end
+$upscope $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b1010 #
+$end
+#0
+$dumpvars
+xD
+xC
+xB
+xA
+x@
+x?
+x>
+x=
+x<
+x;
+x:
+x9
+x8
+x7
+x6
+x5
+x4
+x3
+x2
+x1
+x0
+x/
+x.
+bx -
+bx ,
+bx +
+bx *
+x)
+x(
+x'
+0&
+0%
+0$
+x"
+x!
+$end
+#5000
+1'
+1(
+0)
+1"
+0A
+0C
+0@
+0=
+0:
+07
+04
+01
+0.
+0>
+0;
+08
+05
+02
+0/
+0!
+b10111101 *
+b0 +
+0D
+0B
+0?
+b0 -
+0<
+09
+06
+03
+b0 ,
+00
+1$
+#10000
+0$
+1&
+1%
+#15000
+0'
+1)
+1A
+0"
+b1000 -
+1D
+b1111011 *
+1$
+#20000
+0$
+#25000
+1'
+0(
+1"
+0A
+1>
+b11110110 *
+0D
+b100 -
+1B
+1$
+#30000
+0$
+#35000
+1(
+0)
+1;
+0>
+1A
+1?
+0B
+b1010 -
+1D
+b11101101 *
+1$
+#40000
+0$
+#45000
+1>
+0;
+18
+b11011011 *
+1B
+0?
+b1101 -
+1<
+1$
+#50000
+0$
+#55000
+0(
+1)
+15
+1@
+1=
+1:
+08
+1;
+b1110000 +
+b1000 ,
+19
+0<
+b1110 -
+1?
+b10110111 *
+1$
+#60000
+0$
+#65000
+0"
+18
+14
+05
+12
+0@
+17
+b1101111 *
+b1111 -
+1<
+09
+b111100 +
+b100 ,
+16
+1$
+#70000
+0$
+#75000
+0'
+0)
+1/
+0:
+11
+02
+15
+1@
+07
+0A
+0=
+1"
+13
+06
+b1010 ,
+19
+b1000110 +
+b111 -
+0D
+b11011111 *
+1$
+#80000
+0$
+#85000
+1A
+1C
+0>
+12
+0/
+0@
+1!
+17
+1.
+b10111110 *
+1D
+b1011 -
+0B
+16
+03
+b10001111 +
+b1101 ,
+10
+1$
+#90000
+0$
+0&
+#95000
+1(
+1)
+1/
+08
+04
+0.
+0;
+0C
+1@
+1=
+1:
+01
+0"
+b1111 ,
+13
+0<
+b1111000 +
+b1000 -
+0?
+b1111100 *
+1$
+#100000
+0$
+1&
+#105000
+0(
+0)
+1"
+0A
+1>
+0=
+14
+05
+0@
+b11111000 *
+0D
+b100 -
+1B
+b11100 +
+b111 ,
+09
+1$
+#110000
+0$
+#115000
+1'
+1)
+02
+1;
+11
+0>
+1A
+b11 ,
+06
+1?
+0B
+b11110 +
+b1010 -
+1D
+b11110000 *
+1$
+#120000
+0$
+#125000
+1>
+0;
+01
+18
+1.
+0/
+0:
+b11100001 *
+1B
+0?
+b1101 -
+1<
+b1101 +
+b1 ,
+03
+1$
+#130000
+0$
+#135000
+0'
+1(
+0!
+07
+04
+15
+1@
+1=
+1:
+08
+0.
+1;
+00
+b1000 ,
+19
+0<
+b1110000 +
+b1110 -
+1?
+b11000011 *
+1$
+#140000
+0$
+#145000
+1'
+0(
+18
+14
+05
+12
+0@
+17
+b10000110 *
+b1111 -
+1<
+09
+b111100 +
+b100 ,
+16
+1$
+#150000
+0$
+#155000
+0'
+1(
+1/
+0=
+11
+02
+15
+1C
+07
+0"
+13
+06
+b10010110 +
+b1010 ,
+19
+b1101 *
+1$
+#160000
+0$
+#165000
+0A
+0C
+17
+12
+1@
+04
+0/
+1!
+1.
+b11010 *
+b111 -
+0D
+16
+03
+b1011011 +
+b1101 ,
+10
+1$
+#170000
+0$
+#175000
+1'
+0)
+0!
+0.
+1/
+0>
+0@
+1=
+0:
+00
+b1110 ,
+13
+b101010 +
+b11 -
+0B
+b110100 *
+1$
+#180000
+0$
+#185000
+0(
+1)
+0;
+0=
+1!
+14
+1.
+b1101001 *
+b1 -
+0?
+b1111 +
+b1111 ,
+10
+1$
+#190000
+0$

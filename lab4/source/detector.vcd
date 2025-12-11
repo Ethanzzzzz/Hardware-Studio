@@ -1,0 +1,206 @@
+$date
+	Thu Nov  9 16:17:21 2023
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module testbench $end
+$var wire 1 ! dec $end
+$var reg 1 " clk $end
+$var reg 1 # in $end
+$var reg 1 $ rst_n $end
+$scope module test $end
+$var wire 1 " clk $end
+$var wire 1 # in $end
+$var wire 1 $ rst_n $end
+$var parameter 3 % S0 $end
+$var parameter 3 & S1 $end
+$var parameter 3 ' S2 $end
+$var parameter 3 ( S3 $end
+$var parameter 3 ) S4 $end
+$var parameter 3 * S5 $end
+$var parameter 3 + S6 $end
+$var parameter 3 , S7 $end
+$var reg 2 - cnt [1:0] $end
+$var reg 1 ! dec $end
+$var reg 3 . next_state [2:0] $end
+$var reg 3 / state [2:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b111 ,
+b110 +
+b101 *
+b100 )
+b11 (
+b10 '
+b1 &
+b0 %
+$end
+#0
+$dumpvars
+b0 /
+b0 .
+b0 -
+0$
+0#
+1"
+0!
+$end
+#5000
+b100 .
+1$
+0"
+#10000
+b100 /
+b1 -
+1"
+#15000
+b101 .
+0"
+1#
+#20000
+b11 .
+b10 -
+b101 /
+1"
+#25000
+0"
+#30000
+1!
+b1 .
+b11 /
+b11 -
+1"
+#35000
+0"
+#40000
+0!
+b0 -
+b0 /
+1"
+#45000
+b100 .
+0"
+0#
+#50000
+b100 /
+b1 -
+1"
+#55000
+b101 .
+0"
+1#
+#60000
+b11 .
+b10 -
+b101 /
+1"
+#65000
+0"
+#70000
+1!
+b1 .
+b11 /
+b11 -
+1"
+#75000
+0!
+b100 .
+0"
+0#
+#80000
+b0 -
+b0 /
+1"
+#85000
+b1 .
+0"
+1#
+#90000
+b110 .
+b1 /
+b1 -
+1"
+#95000
+b10 .
+0"
+0#
+#100000
+b11 .
+b10 -
+b10 /
+1"
+#105000
+0"
+#110000
+b100 .
+b11 /
+b11 -
+1"
+#115000
+1!
+b1 .
+0"
+1#
+#120000
+0!
+b0 -
+b0 /
+1"
+#125000
+b100 .
+0"
+0#
+#130000
+b100 /
+b1 -
+1"
+#135000
+b101 .
+0"
+1#
+#140000
+b11 .
+b10 -
+b101 /
+1"
+#145000
+b10 .
+0"
+0#
+#150000
+b11 .
+b10 /
+b11 -
+1"
+#155000
+0"
+#160000
+b100 .
+b0 -
+b0 /
+1"
+#165000
+0"
+#170000
+b100 /
+b1 -
+1"
+#175000
+0"
+#180000
+b10 -
+1"
+#185000
+0"
+#190000
+b11 -
+1"
+#195000
+0"

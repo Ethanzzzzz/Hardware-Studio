@@ -1,0 +1,85 @@
+Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
+| Date         : Mon Nov  6 03:14:43 2023
+| Host         : Ethan-SP5 running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file Built_In_Self_Test_control_sets_placed.rpt
+| Design       : Built_In_Self_Test
+| Device       : xc7a35t
+-----------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |     7 |
+|    Minimum number of control sets                        |     7 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |     9 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |     7 |
+| >= 0 to < 4        |     0 |
+| >= 4 to < 6        |     1 |
+| >= 6 to < 8        |     1 |
+| >= 8 to < 10       |     2 |
+| >= 10 to < 12      |     0 |
+| >= 12 to < 14      |     1 |
+| >= 14 to < 16      |     0 |
+| >= 16              |     2 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |              39 |           14 |
+| No           | No                    | Yes                    |               0 |            0 |
+| No           | Yes                   | No                     |              32 |            9 |
+| Yes          | No                    | No                     |               8 |            2 |
+| Yes          | No                    | Yes                    |               0 |            0 |
+| Yes          | Yes                   | No                     |               8 |            3 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++-------------------------+---------------------+---------------------+------------------+----------------+--------------+
+|       Clock Signal      |    Enable Signal    |   Set/Reset Signal  | Slice Load Count | Bel Load Count | Bels / Slice |
++-------------------------+---------------------+---------------------+------------------+----------------+--------------+
+|  AN_reg[3]_i_2_n_0      |                     |                     |                2 |              4 |         2.00 |
+|  display_reg[6]_i_2_n_0 |                     |                     |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG          | op1/one_pulse_d_clk | op2/one_pulse_reset |                3 |              8 |         2.67 |
+|  clk_IBUF_BUFG          | op1/E[0]            |                     |                2 |              8 |         4.00 |
+|  clk_IBUF_BUFG          |                     |                     |                4 |             12 |         3.00 |
+|  clk_div                |                     |                     |                5 |             16 |         3.20 |
+|  clk_IBUF_BUFG          |                     | cnt[31]_i_1_n_0     |                9 |             32 |         3.56 |
++-------------------------+---------------------+---------------------+------------------+----------------+--------------+
+
+

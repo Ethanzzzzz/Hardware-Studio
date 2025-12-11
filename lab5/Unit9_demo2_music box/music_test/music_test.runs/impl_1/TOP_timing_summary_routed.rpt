@@ -1,0 +1,1709 @@
+Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
+| Date         : Fri Nov 17 03:24:14 2023
+| Host         : Ethan-SP5 running 64-bit major release  (build 9200)
+| Command      : report_timing_summary -max_paths 10 -file TOP_timing_summary_routed.rpt -pb TOP_timing_summary_routed.pb -rpx TOP_timing_summary_routed.rpx -warn_on_violation
+| Design       : TOP
+| Device       : 7a35t-cpg236
+| Speed File   : -1  PRODUCTION 1.23 2018-06-13
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Summary Report
+
+------------------------------------------------------------------------------------------------
+| Timer Settings
+| --------------
+------------------------------------------------------------------------------------------------
+
+  Enable Multi Corner Analysis               :  Yes
+  Enable Pessimism Removal                   :  Yes
+  Pessimism Removal Resolution               :  Nearest Common Node
+  Enable Input Delay Default Clock           :  No
+  Enable Preset / Clear Arcs                 :  No
+  Disable Flight Delays                      :  No
+  Ignore I/O Paths                           :  No
+  Timing Early Launch at Borrowing Latches   :  No
+  Borrow Time for Max Delay Exceptions       :  Yes
+  Merge Timing Exceptions                    :  Yes
+
+  Corner  Analyze    Analyze    
+  Name    Max Paths  Min Paths  
+  ------  ---------  ---------  
+  Slow    Yes        Yes        
+  Fast    Yes        Yes        
+
+
+
+check_timing report
+
+Table of Contents
+-----------------
+1. checking no_clock (8)
+2. checking constant_clock (0)
+3. checking pulse_width_clock (0)
+4. checking unconstrained_internal_endpoints (16)
+5. checking no_input_delay (1)
+6. checking no_output_delay (1)
+7. checking multiple_clock (0)
+8. checking generated_clocks (0)
+9. checking loops (0)
+10. checking partial_input_delay (0)
+11. checking partial_output_delay (0)
+12. checking latch_loops (0)
+
+1. checking no_clock (8)
+------------------------
+ There are 8 register/latch pins with no clock driven by root clock pin: btSpeedGen/PWM_reg/Q (HIGH)
+
+
+2. checking constant_clock (0)
+------------------------------
+ There are 0 register/latch pins with constant_clock.
+
+
+3. checking pulse_width_clock (0)
+---------------------------------
+ There are 0 register/latch pins which need pulse_width check
+
+
+4. checking unconstrained_internal_endpoints (16)
+-------------------------------------------------
+ There are 16 pins that are not constrained for maximum delay. (HIGH)
+
+ There are 0 pins that are not constrained for maximum delay due to constant clock.
+
+
+5. checking no_input_delay (1)
+------------------------------
+ There is 1 input port with no input delay specified. (HIGH)
+
+ There are 0 input ports with no input delay but user has a false path constraint.
+
+
+6. checking no_output_delay (1)
+-------------------------------
+ There is 1 port with no output delay specified. (HIGH)
+
+ There are 0 ports with no output delay but user has a false path constraint
+
+ There are 0 ports with no output delay but with a timing clock defined on it or propagating through it
+
+
+7. checking multiple_clock (0)
+------------------------------
+ There are 0 register/latch pins with multiple clocks.
+
+
+8. checking generated_clocks (0)
+--------------------------------
+ There are 0 generated clocks that are not connected to a clock source.
+
+
+9. checking loops (0)
+---------------------
+ There are 0 combinational loops in the design.
+
+
+10. checking partial_input_delay (0)
+------------------------------------
+ There are 0 input ports with partial input delay specified.
+
+
+11. checking partial_output_delay (0)
+-------------------------------------
+ There are 0 ports with partial output delay specified.
+
+
+12. checking latch_loops (0)
+----------------------------
+ There are 0 combinational latch loops in the design through latch input
+
+
+
+------------------------------------------------------------------------------------------------
+| Design Timing Summary
+| ---------------------
+------------------------------------------------------------------------------------------------
+
+    WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+    -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+      4.030        0.000                      0                   66        0.288        0.000                      0                   66        4.500        0.000                       0                    67  
+
+
+All user specified timing constraints are met.
+
+
+------------------------------------------------------------------------------------------------
+| Clock Summary
+| -------------
+------------------------------------------------------------------------------------------------
+
+Clock        Waveform(ns)       Period(ns)      Frequency(MHz)
+-----        ------------       ----------      --------------
+sys_clk_pin  {0.000 5.000}      10.000          100.000         
+
+
+------------------------------------------------------------------------------------------------
+| Intra Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+Clock             WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+-----             -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+sys_clk_pin         4.030        0.000                      0                   66        0.288        0.000                      0                   66        4.500        0.000                       0                    67  
+
+
+------------------------------------------------------------------------------------------------
+| Inter Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| Other Path Groups Table
+| -----------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    ----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| Timing Details
+| --------------
+------------------------------------------------------------------------------------------------
+
+
+---------------------------------------------------------------------------------------------------
+From Clock:  sys_clk_pin
+  To Clock:  sys_clk_pin
+
+Setup :            0  Failing Endpoints,  Worst Slack        4.030ns,  Total Violation        0.000ns
+Hold  :            0  Failing Endpoints,  Worst Slack        0.288ns,  Total Violation        0.000ns
+PW    :            0  Failing Endpoints,  Worst Slack        4.500ns,  Total Violation        0.000ns
+---------------------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             4.030ns  (required time - arrival time)
+  Source:                 btSpeedGen/count_reg[6]/C
+                            (rising edge-triggered cell FDCE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            btSpeedGen/count_reg[29]/D
+                            (rising edge-triggered cell FDCE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (sys_clk_pin rise@10.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        6.029ns  (logic 3.456ns (57.325%)  route 2.573ns (42.675%))
+  Logic Levels:           14  (CARRY4=12 LUT2=2)
+  Clock Path Skew:        -0.015ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    4.781ns = ( 14.781 - 10.000 ) 
+    Source Clock Delay      (SCD):    5.070ns
+    Clock Pessimism Removal (CPR):    0.274ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         1.458     1.458 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.967     3.425    clk_IBUF
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.096     3.521 r  clk_IBUF_BUFG_inst/O
+                         net (fo=66, routed)          1.549     5.070    btSpeedGen/clk_IBUF_BUFG
+    SLICE_X12Y25         FDCE                                         r  btSpeedGen/count_reg[6]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X12Y25         FDCE (Prop_fdce_C_Q)         0.518     5.588 f  btSpeedGen/count_reg[6]/Q
+                         net (fo=4, routed)           0.957     6.546    btSpeedGen/count_reg[6]
+    SLICE_X14Y27         LUT2 (Prop_lut2_I0_O)        0.124     6.670 r  btSpeedGen/count1_carry_i_5__0/O
+                         net (fo=1, routed)           0.000     6.670    btSpeedGen/count1_carry_i_5__0_n_0
+    SLICE_X14Y27         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.533     7.203 r  btSpeedGen/count1_carry/CO[3]
+                         net (fo=1, routed)           0.000     7.203    btSpeedGen/count1_carry_n_0
+    SLICE_X14Y28         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     7.320 r  btSpeedGen/count1_carry__0/CO[3]
+                         net (fo=1, routed)           0.000     7.320    btSpeedGen/count1_carry__0_n_0
+    SLICE_X14Y29         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     7.437 r  btSpeedGen/count1_carry__1/CO[3]
+                         net (fo=1, routed)           0.000     7.437    btSpeedGen/count1_carry__1_n_0
+    SLICE_X14Y30         CARRY4 (Prop_carry4_CI_CO[1])
+                                                      0.157     7.594 r  btSpeedGen/count1_carry__2/CO[1]
+                         net (fo=34, routed)          1.606     9.200    btSpeedGen/count1_carry__2_n_2
+    SLICE_X12Y24         LUT2 (Prop_lut2_I1_O)        0.332     9.532 r  btSpeedGen/count[0]_i_4/O
+                         net (fo=1, routed)           0.000     9.532    btSpeedGen/count[0]_i_4_n_0
+    SLICE_X12Y24         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.533    10.065 r  btSpeedGen/count_reg[0]_i_1/CO[3]
+                         net (fo=1, routed)           0.009    10.074    btSpeedGen/count_reg[0]_i_1_n_0
+    SLICE_X12Y25         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.191 r  btSpeedGen/count_reg[4]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.191    btSpeedGen/count_reg[4]_i_1_n_0
+    SLICE_X12Y26         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.308 r  btSpeedGen/count_reg[8]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.308    btSpeedGen/count_reg[8]_i_1_n_0
+    SLICE_X12Y27         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.425 r  btSpeedGen/count_reg[12]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.425    btSpeedGen/count_reg[12]_i_1_n_0
+    SLICE_X12Y28         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.542 r  btSpeedGen/count_reg[16]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.542    btSpeedGen/count_reg[16]_i_1_n_0
+    SLICE_X12Y29         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.659 r  btSpeedGen/count_reg[20]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.659    btSpeedGen/count_reg[20]_i_1_n_0
+    SLICE_X12Y30         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.776 r  btSpeedGen/count_reg[24]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.776    btSpeedGen/count_reg[24]_i_1_n_0
+    SLICE_X12Y31         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.323    11.099 r  btSpeedGen/count_reg[28]_i_1/O[1]
+                         net (fo=1, routed)           0.000    11.099    btSpeedGen/count_reg[28]_i_1_n_6
+    SLICE_X12Y31         FDCE                                         r  btSpeedGen/count_reg[29]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                     10.000    10.000 r  
+    W5                                                0.000    10.000 r  clk (IN)
+                         net (fo=0)                   0.000    10.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         1.388    11.388 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.862    13.250    clk_IBUF
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.091    13.341 r  clk_IBUF_BUFG_inst/O
+                         net (fo=66, routed)          1.440    14.781    btSpeedGen/clk_IBUF_BUFG
+    SLICE_X12Y31         FDCE                                         r  btSpeedGen/count_reg[29]/C
+                         clock pessimism              0.274    15.055    
+                         clock uncertainty           -0.035    15.020    
+    SLICE_X12Y31         FDCE (Setup_fdce_C_D)        0.109    15.129    btSpeedGen/count_reg[29]
+  -------------------------------------------------------------------
+                         required time                         15.129    
+                         arrival time                         -11.099    
+  -------------------------------------------------------------------
+                         slack                                  4.030    
+
+Slack (MET) :             4.038ns  (required time - arrival time)
+  Source:                 btSpeedGen/count_reg[6]/C
+                            (rising edge-triggered cell FDCE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            btSpeedGen/count_reg[31]/D
+                            (rising edge-triggered cell FDCE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (sys_clk_pin rise@10.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        6.021ns  (logic 3.448ns (57.268%)  route 2.573ns (42.732%))
+  Logic Levels:           14  (CARRY4=12 LUT2=2)
+  Clock Path Skew:        -0.015ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    4.781ns = ( 14.781 - 10.000 ) 
+    Source Clock Delay      (SCD):    5.070ns
+    Clock Pessimism Removal (CPR):    0.274ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         1.458     1.458 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.967     3.425    clk_IBUF
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.096     3.521 r  clk_IBUF_BUFG_inst/O
+                         net (fo=66, routed)          1.549     5.070    btSpeedGen/clk_IBUF_BUFG
+    SLICE_X12Y25         FDCE                                         r  btSpeedGen/count_reg[6]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X12Y25         FDCE (Prop_fdce_C_Q)         0.518     5.588 f  btSpeedGen/count_reg[6]/Q
+                         net (fo=4, routed)           0.957     6.546    btSpeedGen/count_reg[6]
+    SLICE_X14Y27         LUT2 (Prop_lut2_I0_O)        0.124     6.670 r  btSpeedGen/count1_carry_i_5__0/O
+                         net (fo=1, routed)           0.000     6.670    btSpeedGen/count1_carry_i_5__0_n_0
+    SLICE_X14Y27         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.533     7.203 r  btSpeedGen/count1_carry/CO[3]
+                         net (fo=1, routed)           0.000     7.203    btSpeedGen/count1_carry_n_0
+    SLICE_X14Y28         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     7.320 r  btSpeedGen/count1_carry__0/CO[3]
+                         net (fo=1, routed)           0.000     7.320    btSpeedGen/count1_carry__0_n_0
+    SLICE_X14Y29         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     7.437 r  btSpeedGen/count1_carry__1/CO[3]
+                         net (fo=1, routed)           0.000     7.437    btSpeedGen/count1_carry__1_n_0
+    SLICE_X14Y30         CARRY4 (Prop_carry4_CI_CO[1])
+                                                      0.157     7.594 r  btSpeedGen/count1_carry__2/CO[1]
+                         net (fo=34, routed)          1.606     9.200    btSpeedGen/count1_carry__2_n_2
+    SLICE_X12Y24         LUT2 (Prop_lut2_I1_O)        0.332     9.532 r  btSpeedGen/count[0]_i_4/O
+                         net (fo=1, routed)           0.000     9.532    btSpeedGen/count[0]_i_4_n_0
+    SLICE_X12Y24         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.533    10.065 r  btSpeedGen/count_reg[0]_i_1/CO[3]
+                         net (fo=1, routed)           0.009    10.074    btSpeedGen/count_reg[0]_i_1_n_0
+    SLICE_X12Y25         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.191 r  btSpeedGen/count_reg[4]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.191    btSpeedGen/count_reg[4]_i_1_n_0
+    SLICE_X12Y26         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.308 r  btSpeedGen/count_reg[8]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.308    btSpeedGen/count_reg[8]_i_1_n_0
+    SLICE_X12Y27         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.425 r  btSpeedGen/count_reg[12]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.425    btSpeedGen/count_reg[12]_i_1_n_0
+    SLICE_X12Y28         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.542 r  btSpeedGen/count_reg[16]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.542    btSpeedGen/count_reg[16]_i_1_n_0
+    SLICE_X12Y29         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.659 r  btSpeedGen/count_reg[20]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.659    btSpeedGen/count_reg[20]_i_1_n_0
+    SLICE_X12Y30         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.776 r  btSpeedGen/count_reg[24]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.776    btSpeedGen/count_reg[24]_i_1_n_0
+    SLICE_X12Y31         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.315    11.091 r  btSpeedGen/count_reg[28]_i_1/O[3]
+                         net (fo=1, routed)           0.000    11.091    btSpeedGen/count_reg[28]_i_1_n_4
+    SLICE_X12Y31         FDCE                                         r  btSpeedGen/count_reg[31]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                     10.000    10.000 r  
+    W5                                                0.000    10.000 r  clk (IN)
+                         net (fo=0)                   0.000    10.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         1.388    11.388 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.862    13.250    clk_IBUF
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.091    13.341 r  clk_IBUF_BUFG_inst/O
+                         net (fo=66, routed)          1.440    14.781    btSpeedGen/clk_IBUF_BUFG
+    SLICE_X12Y31         FDCE                                         r  btSpeedGen/count_reg[31]/C
+                         clock pessimism              0.274    15.055    
+                         clock uncertainty           -0.035    15.020    
+    SLICE_X12Y31         FDCE (Setup_fdce_C_D)        0.109    15.129    btSpeedGen/count_reg[31]
+  -------------------------------------------------------------------
+                         required time                         15.129    
+                         arrival time                         -11.091    
+  -------------------------------------------------------------------
+                         slack                                  4.038    
+
+Slack (MET) :             4.114ns  (required time - arrival time)
+  Source:                 btSpeedGen/count_reg[6]/C
+                            (rising edge-triggered cell FDCE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            btSpeedGen/count_reg[30]/D
+                            (rising edge-triggered cell FDCE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (sys_clk_pin rise@10.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        5.945ns  (logic 3.372ns (56.722%)  route 2.573ns (43.278%))
+  Logic Levels:           14  (CARRY4=12 LUT2=2)
+  Clock Path Skew:        -0.015ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    4.781ns = ( 14.781 - 10.000 ) 
+    Source Clock Delay      (SCD):    5.070ns
+    Clock Pessimism Removal (CPR):    0.274ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         1.458     1.458 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.967     3.425    clk_IBUF
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.096     3.521 r  clk_IBUF_BUFG_inst/O
+                         net (fo=66, routed)          1.549     5.070    btSpeedGen/clk_IBUF_BUFG
+    SLICE_X12Y25         FDCE                                         r  btSpeedGen/count_reg[6]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X12Y25         FDCE (Prop_fdce_C_Q)         0.518     5.588 f  btSpeedGen/count_reg[6]/Q
+                         net (fo=4, routed)           0.957     6.546    btSpeedGen/count_reg[6]
+    SLICE_X14Y27         LUT2 (Prop_lut2_I0_O)        0.124     6.670 r  btSpeedGen/count1_carry_i_5__0/O
+                         net (fo=1, routed)           0.000     6.670    btSpeedGen/count1_carry_i_5__0_n_0
+    SLICE_X14Y27         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.533     7.203 r  btSpeedGen/count1_carry/CO[3]
+                         net (fo=1, routed)           0.000     7.203    btSpeedGen/count1_carry_n_0
+    SLICE_X14Y28         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     7.320 r  btSpeedGen/count1_carry__0/CO[3]
+                         net (fo=1, routed)           0.000     7.320    btSpeedGen/count1_carry__0_n_0
+    SLICE_X14Y29         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     7.437 r  btSpeedGen/count1_carry__1/CO[3]
+                         net (fo=1, routed)           0.000     7.437    btSpeedGen/count1_carry__1_n_0
+    SLICE_X14Y30         CARRY4 (Prop_carry4_CI_CO[1])
+                                                      0.157     7.594 r  btSpeedGen/count1_carry__2/CO[1]
+                         net (fo=34, routed)          1.606     9.200    btSpeedGen/count1_carry__2_n_2
+    SLICE_X12Y24         LUT2 (Prop_lut2_I1_O)        0.332     9.532 r  btSpeedGen/count[0]_i_4/O
+                         net (fo=1, routed)           0.000     9.532    btSpeedGen/count[0]_i_4_n_0
+    SLICE_X12Y24         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.533    10.065 r  btSpeedGen/count_reg[0]_i_1/CO[3]
+                         net (fo=1, routed)           0.009    10.074    btSpeedGen/count_reg[0]_i_1_n_0
+    SLICE_X12Y25         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.191 r  btSpeedGen/count_reg[4]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.191    btSpeedGen/count_reg[4]_i_1_n_0
+    SLICE_X12Y26         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.308 r  btSpeedGen/count_reg[8]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.308    btSpeedGen/count_reg[8]_i_1_n_0
+    SLICE_X12Y27         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.425 r  btSpeedGen/count_reg[12]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.425    btSpeedGen/count_reg[12]_i_1_n_0
+    SLICE_X12Y28         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.542 r  btSpeedGen/count_reg[16]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.542    btSpeedGen/count_reg[16]_i_1_n_0
+    SLICE_X12Y29         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.659 r  btSpeedGen/count_reg[20]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.659    btSpeedGen/count_reg[20]_i_1_n_0
+    SLICE_X12Y30         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.776 r  btSpeedGen/count_reg[24]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.776    btSpeedGen/count_reg[24]_i_1_n_0
+    SLICE_X12Y31         CARRY4 (Prop_carry4_CI_O[2])
+                                                      0.239    11.015 r  btSpeedGen/count_reg[28]_i_1/O[2]
+                         net (fo=1, routed)           0.000    11.015    btSpeedGen/count_reg[28]_i_1_n_5
+    SLICE_X12Y31         FDCE                                         r  btSpeedGen/count_reg[30]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                     10.000    10.000 r  
+    W5                                                0.000    10.000 r  clk (IN)
+                         net (fo=0)                   0.000    10.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         1.388    11.388 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.862    13.250    clk_IBUF
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.091    13.341 r  clk_IBUF_BUFG_inst/O
+                         net (fo=66, routed)          1.440    14.781    btSpeedGen/clk_IBUF_BUFG
+    SLICE_X12Y31         FDCE                                         r  btSpeedGen/count_reg[30]/C
+                         clock pessimism              0.274    15.055    
+                         clock uncertainty           -0.035    15.020    
+    SLICE_X12Y31         FDCE (Setup_fdce_C_D)        0.109    15.129    btSpeedGen/count_reg[30]
+  -------------------------------------------------------------------
+                         required time                         15.129    
+                         arrival time                         -11.015    
+  -------------------------------------------------------------------
+                         slack                                  4.114    
+
+Slack (MET) :             4.134ns  (required time - arrival time)
+  Source:                 btSpeedGen/count_reg[6]/C
+                            (rising edge-triggered cell FDCE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            btSpeedGen/count_reg[28]/D
+                            (rising edge-triggered cell FDCE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (sys_clk_pin rise@10.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        5.925ns  (logic 3.352ns (56.576%)  route 2.573ns (43.424%))
+  Logic Levels:           14  (CARRY4=12 LUT2=2)
+  Clock Path Skew:        -0.015ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    4.781ns = ( 14.781 - 10.000 ) 
+    Source Clock Delay      (SCD):    5.070ns
+    Clock Pessimism Removal (CPR):    0.274ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         1.458     1.458 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.967     3.425    clk_IBUF
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.096     3.521 r  clk_IBUF_BUFG_inst/O
+                         net (fo=66, routed)          1.549     5.070    btSpeedGen/clk_IBUF_BUFG
+    SLICE_X12Y25         FDCE                                         r  btSpeedGen/count_reg[6]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X12Y25         FDCE (Prop_fdce_C_Q)         0.518     5.588 f  btSpeedGen/count_reg[6]/Q
+                         net (fo=4, routed)           0.957     6.546    btSpeedGen/count_reg[6]
+    SLICE_X14Y27         LUT2 (Prop_lut2_I0_O)        0.124     6.670 r  btSpeedGen/count1_carry_i_5__0/O
+                         net (fo=1, routed)           0.000     6.670    btSpeedGen/count1_carry_i_5__0_n_0
+    SLICE_X14Y27         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.533     7.203 r  btSpeedGen/count1_carry/CO[3]
+                         net (fo=1, routed)           0.000     7.203    btSpeedGen/count1_carry_n_0
+    SLICE_X14Y28         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     7.320 r  btSpeedGen/count1_carry__0/CO[3]
+                         net (fo=1, routed)           0.000     7.320    btSpeedGen/count1_carry__0_n_0
+    SLICE_X14Y29         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     7.437 r  btSpeedGen/count1_carry__1/CO[3]
+                         net (fo=1, routed)           0.000     7.437    btSpeedGen/count1_carry__1_n_0
+    SLICE_X14Y30         CARRY4 (Prop_carry4_CI_CO[1])
+                                                      0.157     7.594 r  btSpeedGen/count1_carry__2/CO[1]
+                         net (fo=34, routed)          1.606     9.200    btSpeedGen/count1_carry__2_n_2
+    SLICE_X12Y24         LUT2 (Prop_lut2_I1_O)        0.332     9.532 r  btSpeedGen/count[0]_i_4/O
+                         net (fo=1, routed)           0.000     9.532    btSpeedGen/count[0]_i_4_n_0
+    SLICE_X12Y24         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.533    10.065 r  btSpeedGen/count_reg[0]_i_1/CO[3]
+                         net (fo=1, routed)           0.009    10.074    btSpeedGen/count_reg[0]_i_1_n_0
+    SLICE_X12Y25         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.191 r  btSpeedGen/count_reg[4]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.191    btSpeedGen/count_reg[4]_i_1_n_0
+    SLICE_X12Y26         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.308 r  btSpeedGen/count_reg[8]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.308    btSpeedGen/count_reg[8]_i_1_n_0
+    SLICE_X12Y27         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.425 r  btSpeedGen/count_reg[12]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.425    btSpeedGen/count_reg[12]_i_1_n_0
+    SLICE_X12Y28         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.542 r  btSpeedGen/count_reg[16]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.542    btSpeedGen/count_reg[16]_i_1_n_0
+    SLICE_X12Y29         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.659 r  btSpeedGen/count_reg[20]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.659    btSpeedGen/count_reg[20]_i_1_n_0
+    SLICE_X12Y30         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.776 r  btSpeedGen/count_reg[24]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.776    btSpeedGen/count_reg[24]_i_1_n_0
+    SLICE_X12Y31         CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.219    10.995 r  btSpeedGen/count_reg[28]_i_1/O[0]
+                         net (fo=1, routed)           0.000    10.995    btSpeedGen/count_reg[28]_i_1_n_7
+    SLICE_X12Y31         FDCE                                         r  btSpeedGen/count_reg[28]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                     10.000    10.000 r  
+    W5                                                0.000    10.000 r  clk (IN)
+                         net (fo=0)                   0.000    10.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         1.388    11.388 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.862    13.250    clk_IBUF
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.091    13.341 r  clk_IBUF_BUFG_inst/O
+                         net (fo=66, routed)          1.440    14.781    btSpeedGen/clk_IBUF_BUFG
+    SLICE_X12Y31         FDCE                                         r  btSpeedGen/count_reg[28]/C
+                         clock pessimism              0.274    15.055    
+                         clock uncertainty           -0.035    15.020    
+    SLICE_X12Y31         FDCE (Setup_fdce_C_D)        0.109    15.129    btSpeedGen/count_reg[28]
+  -------------------------------------------------------------------
+                         required time                         15.129    
+                         arrival time                         -10.995    
+  -------------------------------------------------------------------
+                         slack                                  4.134    
+
+Slack (MET) :             4.146ns  (required time - arrival time)
+  Source:                 btSpeedGen/count_reg[6]/C
+                            (rising edge-triggered cell FDCE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            btSpeedGen/count_reg[25]/D
+                            (rising edge-triggered cell FDCE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (sys_clk_pin rise@10.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        5.912ns  (logic 3.339ns (56.480%)  route 2.573ns (43.520%))
+  Logic Levels:           13  (CARRY4=11 LUT2=2)
+  Clock Path Skew:        -0.016ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    4.780ns = ( 14.780 - 10.000 ) 
+    Source Clock Delay      (SCD):    5.070ns
+    Clock Pessimism Removal (CPR):    0.274ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         1.458     1.458 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.967     3.425    clk_IBUF
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.096     3.521 r  clk_IBUF_BUFG_inst/O
+                         net (fo=66, routed)          1.549     5.070    btSpeedGen/clk_IBUF_BUFG
+    SLICE_X12Y25         FDCE                                         r  btSpeedGen/count_reg[6]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X12Y25         FDCE (Prop_fdce_C_Q)         0.518     5.588 f  btSpeedGen/count_reg[6]/Q
+                         net (fo=4, routed)           0.957     6.546    btSpeedGen/count_reg[6]
+    SLICE_X14Y27         LUT2 (Prop_lut2_I0_O)        0.124     6.670 r  btSpeedGen/count1_carry_i_5__0/O
+                         net (fo=1, routed)           0.000     6.670    btSpeedGen/count1_carry_i_5__0_n_0
+    SLICE_X14Y27         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.533     7.203 r  btSpeedGen/count1_carry/CO[3]
+                         net (fo=1, routed)           0.000     7.203    btSpeedGen/count1_carry_n_0
+    SLICE_X14Y28         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     7.320 r  btSpeedGen/count1_carry__0/CO[3]
+                         net (fo=1, routed)           0.000     7.320    btSpeedGen/count1_carry__0_n_0
+    SLICE_X14Y29         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     7.437 r  btSpeedGen/count1_carry__1/CO[3]
+                         net (fo=1, routed)           0.000     7.437    btSpeedGen/count1_carry__1_n_0
+    SLICE_X14Y30         CARRY4 (Prop_carry4_CI_CO[1])
+                                                      0.157     7.594 r  btSpeedGen/count1_carry__2/CO[1]
+                         net (fo=34, routed)          1.606     9.200    btSpeedGen/count1_carry__2_n_2
+    SLICE_X12Y24         LUT2 (Prop_lut2_I1_O)        0.332     9.532 r  btSpeedGen/count[0]_i_4/O
+                         net (fo=1, routed)           0.000     9.532    btSpeedGen/count[0]_i_4_n_0
+    SLICE_X12Y24         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.533    10.065 r  btSpeedGen/count_reg[0]_i_1/CO[3]
+                         net (fo=1, routed)           0.009    10.074    btSpeedGen/count_reg[0]_i_1_n_0
+    SLICE_X12Y25         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.191 r  btSpeedGen/count_reg[4]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.191    btSpeedGen/count_reg[4]_i_1_n_0
+    SLICE_X12Y26         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.308 r  btSpeedGen/count_reg[8]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.308    btSpeedGen/count_reg[8]_i_1_n_0
+    SLICE_X12Y27         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.425 r  btSpeedGen/count_reg[12]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.425    btSpeedGen/count_reg[12]_i_1_n_0
+    SLICE_X12Y28         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.542 r  btSpeedGen/count_reg[16]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.542    btSpeedGen/count_reg[16]_i_1_n_0
+    SLICE_X12Y29         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.659 r  btSpeedGen/count_reg[20]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.659    btSpeedGen/count_reg[20]_i_1_n_0
+    SLICE_X12Y30         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.323    10.982 r  btSpeedGen/count_reg[24]_i_1/O[1]
+                         net (fo=1, routed)           0.000    10.982    btSpeedGen/count_reg[24]_i_1_n_6
+    SLICE_X12Y30         FDCE                                         r  btSpeedGen/count_reg[25]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                     10.000    10.000 r  
+    W5                                                0.000    10.000 r  clk (IN)
+                         net (fo=0)                   0.000    10.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         1.388    11.388 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.862    13.250    clk_IBUF
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.091    13.341 r  clk_IBUF_BUFG_inst/O
+                         net (fo=66, routed)          1.439    14.780    btSpeedGen/clk_IBUF_BUFG
+    SLICE_X12Y30         FDCE                                         r  btSpeedGen/count_reg[25]/C
+                         clock pessimism              0.274    15.054    
+                         clock uncertainty           -0.035    15.019    
+    SLICE_X12Y30         FDCE (Setup_fdce_C_D)        0.109    15.128    btSpeedGen/count_reg[25]
+  -------------------------------------------------------------------
+                         required time                         15.128    
+                         arrival time                         -10.982    
+  -------------------------------------------------------------------
+                         slack                                  4.146    
+
+Slack (MET) :             4.154ns  (required time - arrival time)
+  Source:                 btSpeedGen/count_reg[6]/C
+                            (rising edge-triggered cell FDCE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            btSpeedGen/count_reg[27]/D
+                            (rising edge-triggered cell FDCE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (sys_clk_pin rise@10.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        5.904ns  (logic 3.331ns (56.421%)  route 2.573ns (43.579%))
+  Logic Levels:           13  (CARRY4=11 LUT2=2)
+  Clock Path Skew:        -0.016ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    4.780ns = ( 14.780 - 10.000 ) 
+    Source Clock Delay      (SCD):    5.070ns
+    Clock Pessimism Removal (CPR):    0.274ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         1.458     1.458 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.967     3.425    clk_IBUF
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.096     3.521 r  clk_IBUF_BUFG_inst/O
+                         net (fo=66, routed)          1.549     5.070    btSpeedGen/clk_IBUF_BUFG
+    SLICE_X12Y25         FDCE                                         r  btSpeedGen/count_reg[6]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X12Y25         FDCE (Prop_fdce_C_Q)         0.518     5.588 f  btSpeedGen/count_reg[6]/Q
+                         net (fo=4, routed)           0.957     6.546    btSpeedGen/count_reg[6]
+    SLICE_X14Y27         LUT2 (Prop_lut2_I0_O)        0.124     6.670 r  btSpeedGen/count1_carry_i_5__0/O
+                         net (fo=1, routed)           0.000     6.670    btSpeedGen/count1_carry_i_5__0_n_0
+    SLICE_X14Y27         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.533     7.203 r  btSpeedGen/count1_carry/CO[3]
+                         net (fo=1, routed)           0.000     7.203    btSpeedGen/count1_carry_n_0
+    SLICE_X14Y28         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     7.320 r  btSpeedGen/count1_carry__0/CO[3]
+                         net (fo=1, routed)           0.000     7.320    btSpeedGen/count1_carry__0_n_0
+    SLICE_X14Y29         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     7.437 r  btSpeedGen/count1_carry__1/CO[3]
+                         net (fo=1, routed)           0.000     7.437    btSpeedGen/count1_carry__1_n_0
+    SLICE_X14Y30         CARRY4 (Prop_carry4_CI_CO[1])
+                                                      0.157     7.594 r  btSpeedGen/count1_carry__2/CO[1]
+                         net (fo=34, routed)          1.606     9.200    btSpeedGen/count1_carry__2_n_2
+    SLICE_X12Y24         LUT2 (Prop_lut2_I1_O)        0.332     9.532 r  btSpeedGen/count[0]_i_4/O
+                         net (fo=1, routed)           0.000     9.532    btSpeedGen/count[0]_i_4_n_0
+    SLICE_X12Y24         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.533    10.065 r  btSpeedGen/count_reg[0]_i_1/CO[3]
+                         net (fo=1, routed)           0.009    10.074    btSpeedGen/count_reg[0]_i_1_n_0
+    SLICE_X12Y25         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.191 r  btSpeedGen/count_reg[4]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.191    btSpeedGen/count_reg[4]_i_1_n_0
+    SLICE_X12Y26         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.308 r  btSpeedGen/count_reg[8]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.308    btSpeedGen/count_reg[8]_i_1_n_0
+    SLICE_X12Y27         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.425 r  btSpeedGen/count_reg[12]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.425    btSpeedGen/count_reg[12]_i_1_n_0
+    SLICE_X12Y28         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.542 r  btSpeedGen/count_reg[16]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.542    btSpeedGen/count_reg[16]_i_1_n_0
+    SLICE_X12Y29         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.659 r  btSpeedGen/count_reg[20]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.659    btSpeedGen/count_reg[20]_i_1_n_0
+    SLICE_X12Y30         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.315    10.974 r  btSpeedGen/count_reg[24]_i_1/O[3]
+                         net (fo=1, routed)           0.000    10.974    btSpeedGen/count_reg[24]_i_1_n_4
+    SLICE_X12Y30         FDCE                                         r  btSpeedGen/count_reg[27]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                     10.000    10.000 r  
+    W5                                                0.000    10.000 r  clk (IN)
+                         net (fo=0)                   0.000    10.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         1.388    11.388 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.862    13.250    clk_IBUF
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.091    13.341 r  clk_IBUF_BUFG_inst/O
+                         net (fo=66, routed)          1.439    14.780    btSpeedGen/clk_IBUF_BUFG
+    SLICE_X12Y30         FDCE                                         r  btSpeedGen/count_reg[27]/C
+                         clock pessimism              0.274    15.054    
+                         clock uncertainty           -0.035    15.019    
+    SLICE_X12Y30         FDCE (Setup_fdce_C_D)        0.109    15.128    btSpeedGen/count_reg[27]
+  -------------------------------------------------------------------
+                         required time                         15.128    
+                         arrival time                         -10.974    
+  -------------------------------------------------------------------
+                         slack                                  4.154    
+
+Slack (MET) :             4.230ns  (required time - arrival time)
+  Source:                 btSpeedGen/count_reg[6]/C
+                            (rising edge-triggered cell FDCE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            btSpeedGen/count_reg[26]/D
+                            (rising edge-triggered cell FDCE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (sys_clk_pin rise@10.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        5.828ns  (logic 3.255ns (55.853%)  route 2.573ns (44.147%))
+  Logic Levels:           13  (CARRY4=11 LUT2=2)
+  Clock Path Skew:        -0.016ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    4.780ns = ( 14.780 - 10.000 ) 
+    Source Clock Delay      (SCD):    5.070ns
+    Clock Pessimism Removal (CPR):    0.274ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         1.458     1.458 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.967     3.425    clk_IBUF
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.096     3.521 r  clk_IBUF_BUFG_inst/O
+                         net (fo=66, routed)          1.549     5.070    btSpeedGen/clk_IBUF_BUFG
+    SLICE_X12Y25         FDCE                                         r  btSpeedGen/count_reg[6]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X12Y25         FDCE (Prop_fdce_C_Q)         0.518     5.588 f  btSpeedGen/count_reg[6]/Q
+                         net (fo=4, routed)           0.957     6.546    btSpeedGen/count_reg[6]
+    SLICE_X14Y27         LUT2 (Prop_lut2_I0_O)        0.124     6.670 r  btSpeedGen/count1_carry_i_5__0/O
+                         net (fo=1, routed)           0.000     6.670    btSpeedGen/count1_carry_i_5__0_n_0
+    SLICE_X14Y27         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.533     7.203 r  btSpeedGen/count1_carry/CO[3]
+                         net (fo=1, routed)           0.000     7.203    btSpeedGen/count1_carry_n_0
+    SLICE_X14Y28         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     7.320 r  btSpeedGen/count1_carry__0/CO[3]
+                         net (fo=1, routed)           0.000     7.320    btSpeedGen/count1_carry__0_n_0
+    SLICE_X14Y29         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     7.437 r  btSpeedGen/count1_carry__1/CO[3]
+                         net (fo=1, routed)           0.000     7.437    btSpeedGen/count1_carry__1_n_0
+    SLICE_X14Y30         CARRY4 (Prop_carry4_CI_CO[1])
+                                                      0.157     7.594 r  btSpeedGen/count1_carry__2/CO[1]
+                         net (fo=34, routed)          1.606     9.200    btSpeedGen/count1_carry__2_n_2
+    SLICE_X12Y24         LUT2 (Prop_lut2_I1_O)        0.332     9.532 r  btSpeedGen/count[0]_i_4/O
+                         net (fo=1, routed)           0.000     9.532    btSpeedGen/count[0]_i_4_n_0
+    SLICE_X12Y24         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.533    10.065 r  btSpeedGen/count_reg[0]_i_1/CO[3]
+                         net (fo=1, routed)           0.009    10.074    btSpeedGen/count_reg[0]_i_1_n_0
+    SLICE_X12Y25         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.191 r  btSpeedGen/count_reg[4]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.191    btSpeedGen/count_reg[4]_i_1_n_0
+    SLICE_X12Y26         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.308 r  btSpeedGen/count_reg[8]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.308    btSpeedGen/count_reg[8]_i_1_n_0
+    SLICE_X12Y27         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.425 r  btSpeedGen/count_reg[12]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.425    btSpeedGen/count_reg[12]_i_1_n_0
+    SLICE_X12Y28         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.542 r  btSpeedGen/count_reg[16]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.542    btSpeedGen/count_reg[16]_i_1_n_0
+    SLICE_X12Y29         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.659 r  btSpeedGen/count_reg[20]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.659    btSpeedGen/count_reg[20]_i_1_n_0
+    SLICE_X12Y30         CARRY4 (Prop_carry4_CI_O[2])
+                                                      0.239    10.898 r  btSpeedGen/count_reg[24]_i_1/O[2]
+                         net (fo=1, routed)           0.000    10.898    btSpeedGen/count_reg[24]_i_1_n_5
+    SLICE_X12Y30         FDCE                                         r  btSpeedGen/count_reg[26]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                     10.000    10.000 r  
+    W5                                                0.000    10.000 r  clk (IN)
+                         net (fo=0)                   0.000    10.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         1.388    11.388 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.862    13.250    clk_IBUF
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.091    13.341 r  clk_IBUF_BUFG_inst/O
+                         net (fo=66, routed)          1.439    14.780    btSpeedGen/clk_IBUF_BUFG
+    SLICE_X12Y30         FDCE                                         r  btSpeedGen/count_reg[26]/C
+                         clock pessimism              0.274    15.054    
+                         clock uncertainty           -0.035    15.019    
+    SLICE_X12Y30         FDCE (Setup_fdce_C_D)        0.109    15.128    btSpeedGen/count_reg[26]
+  -------------------------------------------------------------------
+                         required time                         15.128    
+                         arrival time                         -10.898    
+  -------------------------------------------------------------------
+                         slack                                  4.230    
+
+Slack (MET) :             4.250ns  (required time - arrival time)
+  Source:                 btSpeedGen/count_reg[6]/C
+                            (rising edge-triggered cell FDCE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            btSpeedGen/count_reg[24]/D
+                            (rising edge-triggered cell FDCE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (sys_clk_pin rise@10.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        5.808ns  (logic 3.235ns (55.701%)  route 2.573ns (44.299%))
+  Logic Levels:           13  (CARRY4=11 LUT2=2)
+  Clock Path Skew:        -0.016ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    4.780ns = ( 14.780 - 10.000 ) 
+    Source Clock Delay      (SCD):    5.070ns
+    Clock Pessimism Removal (CPR):    0.274ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         1.458     1.458 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.967     3.425    clk_IBUF
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.096     3.521 r  clk_IBUF_BUFG_inst/O
+                         net (fo=66, routed)          1.549     5.070    btSpeedGen/clk_IBUF_BUFG
+    SLICE_X12Y25         FDCE                                         r  btSpeedGen/count_reg[6]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X12Y25         FDCE (Prop_fdce_C_Q)         0.518     5.588 f  btSpeedGen/count_reg[6]/Q
+                         net (fo=4, routed)           0.957     6.546    btSpeedGen/count_reg[6]
+    SLICE_X14Y27         LUT2 (Prop_lut2_I0_O)        0.124     6.670 r  btSpeedGen/count1_carry_i_5__0/O
+                         net (fo=1, routed)           0.000     6.670    btSpeedGen/count1_carry_i_5__0_n_0
+    SLICE_X14Y27         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.533     7.203 r  btSpeedGen/count1_carry/CO[3]
+                         net (fo=1, routed)           0.000     7.203    btSpeedGen/count1_carry_n_0
+    SLICE_X14Y28         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     7.320 r  btSpeedGen/count1_carry__0/CO[3]
+                         net (fo=1, routed)           0.000     7.320    btSpeedGen/count1_carry__0_n_0
+    SLICE_X14Y29         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     7.437 r  btSpeedGen/count1_carry__1/CO[3]
+                         net (fo=1, routed)           0.000     7.437    btSpeedGen/count1_carry__1_n_0
+    SLICE_X14Y30         CARRY4 (Prop_carry4_CI_CO[1])
+                                                      0.157     7.594 r  btSpeedGen/count1_carry__2/CO[1]
+                         net (fo=34, routed)          1.606     9.200    btSpeedGen/count1_carry__2_n_2
+    SLICE_X12Y24         LUT2 (Prop_lut2_I1_O)        0.332     9.532 r  btSpeedGen/count[0]_i_4/O
+                         net (fo=1, routed)           0.000     9.532    btSpeedGen/count[0]_i_4_n_0
+    SLICE_X12Y24         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.533    10.065 r  btSpeedGen/count_reg[0]_i_1/CO[3]
+                         net (fo=1, routed)           0.009    10.074    btSpeedGen/count_reg[0]_i_1_n_0
+    SLICE_X12Y25         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.191 r  btSpeedGen/count_reg[4]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.191    btSpeedGen/count_reg[4]_i_1_n_0
+    SLICE_X12Y26         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.308 r  btSpeedGen/count_reg[8]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.308    btSpeedGen/count_reg[8]_i_1_n_0
+    SLICE_X12Y27         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.425 r  btSpeedGen/count_reg[12]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.425    btSpeedGen/count_reg[12]_i_1_n_0
+    SLICE_X12Y28         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.542 r  btSpeedGen/count_reg[16]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.542    btSpeedGen/count_reg[16]_i_1_n_0
+    SLICE_X12Y29         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.659 r  btSpeedGen/count_reg[20]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.659    btSpeedGen/count_reg[20]_i_1_n_0
+    SLICE_X12Y30         CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.219    10.878 r  btSpeedGen/count_reg[24]_i_1/O[0]
+                         net (fo=1, routed)           0.000    10.878    btSpeedGen/count_reg[24]_i_1_n_7
+    SLICE_X12Y30         FDCE                                         r  btSpeedGen/count_reg[24]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                     10.000    10.000 r  
+    W5                                                0.000    10.000 r  clk (IN)
+                         net (fo=0)                   0.000    10.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         1.388    11.388 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.862    13.250    clk_IBUF
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.091    13.341 r  clk_IBUF_BUFG_inst/O
+                         net (fo=66, routed)          1.439    14.780    btSpeedGen/clk_IBUF_BUFG
+    SLICE_X12Y30         FDCE                                         r  btSpeedGen/count_reg[24]/C
+                         clock pessimism              0.274    15.054    
+                         clock uncertainty           -0.035    15.019    
+    SLICE_X12Y30         FDCE (Setup_fdce_C_D)        0.109    15.128    btSpeedGen/count_reg[24]
+  -------------------------------------------------------------------
+                         required time                         15.128    
+                         arrival time                         -10.878    
+  -------------------------------------------------------------------
+                         slack                                  4.250    
+
+Slack (MET) :             4.263ns  (required time - arrival time)
+  Source:                 btSpeedGen/count_reg[6]/C
+                            (rising edge-triggered cell FDCE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            btSpeedGen/count_reg[21]/D
+                            (rising edge-triggered cell FDCE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (sys_clk_pin rise@10.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        5.795ns  (logic 3.222ns (55.601%)  route 2.573ns (44.399%))
+  Logic Levels:           12  (CARRY4=10 LUT2=2)
+  Clock Path Skew:        -0.016ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    4.780ns = ( 14.780 - 10.000 ) 
+    Source Clock Delay      (SCD):    5.070ns
+    Clock Pessimism Removal (CPR):    0.274ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         1.458     1.458 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.967     3.425    clk_IBUF
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.096     3.521 r  clk_IBUF_BUFG_inst/O
+                         net (fo=66, routed)          1.549     5.070    btSpeedGen/clk_IBUF_BUFG
+    SLICE_X12Y25         FDCE                                         r  btSpeedGen/count_reg[6]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X12Y25         FDCE (Prop_fdce_C_Q)         0.518     5.588 f  btSpeedGen/count_reg[6]/Q
+                         net (fo=4, routed)           0.957     6.546    btSpeedGen/count_reg[6]
+    SLICE_X14Y27         LUT2 (Prop_lut2_I0_O)        0.124     6.670 r  btSpeedGen/count1_carry_i_5__0/O
+                         net (fo=1, routed)           0.000     6.670    btSpeedGen/count1_carry_i_5__0_n_0
+    SLICE_X14Y27         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.533     7.203 r  btSpeedGen/count1_carry/CO[3]
+                         net (fo=1, routed)           0.000     7.203    btSpeedGen/count1_carry_n_0
+    SLICE_X14Y28         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     7.320 r  btSpeedGen/count1_carry__0/CO[3]
+                         net (fo=1, routed)           0.000     7.320    btSpeedGen/count1_carry__0_n_0
+    SLICE_X14Y29         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     7.437 r  btSpeedGen/count1_carry__1/CO[3]
+                         net (fo=1, routed)           0.000     7.437    btSpeedGen/count1_carry__1_n_0
+    SLICE_X14Y30         CARRY4 (Prop_carry4_CI_CO[1])
+                                                      0.157     7.594 r  btSpeedGen/count1_carry__2/CO[1]
+                         net (fo=34, routed)          1.606     9.200    btSpeedGen/count1_carry__2_n_2
+    SLICE_X12Y24         LUT2 (Prop_lut2_I1_O)        0.332     9.532 r  btSpeedGen/count[0]_i_4/O
+                         net (fo=1, routed)           0.000     9.532    btSpeedGen/count[0]_i_4_n_0
+    SLICE_X12Y24         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.533    10.065 r  btSpeedGen/count_reg[0]_i_1/CO[3]
+                         net (fo=1, routed)           0.009    10.074    btSpeedGen/count_reg[0]_i_1_n_0
+    SLICE_X12Y25         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.191 r  btSpeedGen/count_reg[4]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.191    btSpeedGen/count_reg[4]_i_1_n_0
+    SLICE_X12Y26         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.308 r  btSpeedGen/count_reg[8]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.308    btSpeedGen/count_reg[8]_i_1_n_0
+    SLICE_X12Y27         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.425 r  btSpeedGen/count_reg[12]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.425    btSpeedGen/count_reg[12]_i_1_n_0
+    SLICE_X12Y28         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.542 r  btSpeedGen/count_reg[16]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.542    btSpeedGen/count_reg[16]_i_1_n_0
+    SLICE_X12Y29         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.323    10.865 r  btSpeedGen/count_reg[20]_i_1/O[1]
+                         net (fo=1, routed)           0.000    10.865    btSpeedGen/count_reg[20]_i_1_n_6
+    SLICE_X12Y29         FDCE                                         r  btSpeedGen/count_reg[21]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                     10.000    10.000 r  
+    W5                                                0.000    10.000 r  clk (IN)
+                         net (fo=0)                   0.000    10.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         1.388    11.388 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.862    13.250    clk_IBUF
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.091    13.341 r  clk_IBUF_BUFG_inst/O
+                         net (fo=66, routed)          1.439    14.780    btSpeedGen/clk_IBUF_BUFG
+    SLICE_X12Y29         FDCE                                         r  btSpeedGen/count_reg[21]/C
+                         clock pessimism              0.274    15.054    
+                         clock uncertainty           -0.035    15.019    
+    SLICE_X12Y29         FDCE (Setup_fdce_C_D)        0.109    15.128    btSpeedGen/count_reg[21]
+  -------------------------------------------------------------------
+                         required time                         15.128    
+                         arrival time                         -10.865    
+  -------------------------------------------------------------------
+                         slack                                  4.263    
+
+Slack (MET) :             4.271ns  (required time - arrival time)
+  Source:                 btSpeedGen/count_reg[6]/C
+                            (rising edge-triggered cell FDCE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            btSpeedGen/count_reg[23]/D
+                            (rising edge-triggered cell FDCE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (sys_clk_pin rise@10.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        5.787ns  (logic 3.214ns (55.540%)  route 2.573ns (44.460%))
+  Logic Levels:           12  (CARRY4=10 LUT2=2)
+  Clock Path Skew:        -0.016ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    4.780ns = ( 14.780 - 10.000 ) 
+    Source Clock Delay      (SCD):    5.070ns
+    Clock Pessimism Removal (CPR):    0.274ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         1.458     1.458 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.967     3.425    clk_IBUF
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.096     3.521 r  clk_IBUF_BUFG_inst/O
+                         net (fo=66, routed)          1.549     5.070    btSpeedGen/clk_IBUF_BUFG
+    SLICE_X12Y25         FDCE                                         r  btSpeedGen/count_reg[6]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X12Y25         FDCE (Prop_fdce_C_Q)         0.518     5.588 f  btSpeedGen/count_reg[6]/Q
+                         net (fo=4, routed)           0.957     6.546    btSpeedGen/count_reg[6]
+    SLICE_X14Y27         LUT2 (Prop_lut2_I0_O)        0.124     6.670 r  btSpeedGen/count1_carry_i_5__0/O
+                         net (fo=1, routed)           0.000     6.670    btSpeedGen/count1_carry_i_5__0_n_0
+    SLICE_X14Y27         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.533     7.203 r  btSpeedGen/count1_carry/CO[3]
+                         net (fo=1, routed)           0.000     7.203    btSpeedGen/count1_carry_n_0
+    SLICE_X14Y28         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     7.320 r  btSpeedGen/count1_carry__0/CO[3]
+                         net (fo=1, routed)           0.000     7.320    btSpeedGen/count1_carry__0_n_0
+    SLICE_X14Y29         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     7.437 r  btSpeedGen/count1_carry__1/CO[3]
+                         net (fo=1, routed)           0.000     7.437    btSpeedGen/count1_carry__1_n_0
+    SLICE_X14Y30         CARRY4 (Prop_carry4_CI_CO[1])
+                                                      0.157     7.594 r  btSpeedGen/count1_carry__2/CO[1]
+                         net (fo=34, routed)          1.606     9.200    btSpeedGen/count1_carry__2_n_2
+    SLICE_X12Y24         LUT2 (Prop_lut2_I1_O)        0.332     9.532 r  btSpeedGen/count[0]_i_4/O
+                         net (fo=1, routed)           0.000     9.532    btSpeedGen/count[0]_i_4_n_0
+    SLICE_X12Y24         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.533    10.065 r  btSpeedGen/count_reg[0]_i_1/CO[3]
+                         net (fo=1, routed)           0.009    10.074    btSpeedGen/count_reg[0]_i_1_n_0
+    SLICE_X12Y25         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.191 r  btSpeedGen/count_reg[4]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.191    btSpeedGen/count_reg[4]_i_1_n_0
+    SLICE_X12Y26         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.308 r  btSpeedGen/count_reg[8]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.308    btSpeedGen/count_reg[8]_i_1_n_0
+    SLICE_X12Y27         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.425 r  btSpeedGen/count_reg[12]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.425    btSpeedGen/count_reg[12]_i_1_n_0
+    SLICE_X12Y28         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    10.542 r  btSpeedGen/count_reg[16]_i_1/CO[3]
+                         net (fo=1, routed)           0.000    10.542    btSpeedGen/count_reg[16]_i_1_n_0
+    SLICE_X12Y29         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.315    10.857 r  btSpeedGen/count_reg[20]_i_1/O[3]
+                         net (fo=1, routed)           0.000    10.857    btSpeedGen/count_reg[20]_i_1_n_4
+    SLICE_X12Y29         FDCE                                         r  btSpeedGen/count_reg[23]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                     10.000    10.000 r  
+    W5                                                0.000    10.000 r  clk (IN)
+                         net (fo=0)                   0.000    10.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         1.388    11.388 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.862    13.250    clk_IBUF
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.091    13.341 r  clk_IBUF_BUFG_inst/O
+                         net (fo=66, routed)          1.439    14.780    btSpeedGen/clk_IBUF_BUFG
+    SLICE_X12Y29         FDCE                                         r  btSpeedGen/count_reg[23]/C
+                         clock pessimism              0.274    15.054    
+                         clock uncertainty           -0.035    15.019    
+    SLICE_X12Y29         FDCE (Setup_fdce_C_D)        0.109    15.128    btSpeedGen/count_reg[23]
+  -------------------------------------------------------------------
+                         required time                         15.128    
+                         arrival time                         -10.857    
+  -------------------------------------------------------------------
+                         slack                                  4.271    
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             0.288ns  (arrival time - required time)
+  Source:                 toneGen/count_reg[31]/C
+                            (rising edge-triggered cell FDCE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            toneGen/count_reg[31]/D
+                            (rising edge-triggered cell FDCE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (sys_clk_pin rise@0.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        0.422ns  (logic 0.273ns (64.655%)  route 0.149ns (35.345%))
+  Logic Levels:           2  (CARRY4=1 LUT2=1)
+  Clock Path Skew:        0.000ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.961ns
+    Source Clock Delay      (SCD):    1.447ns
+    Clock Pessimism Removal (CPR):    0.514ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         0.226     0.226 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.631     0.858    clk_IBUF
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.026     0.884 r  clk_IBUF_BUFG_inst/O
+                         net (fo=66, routed)          0.564     1.447    toneGen/clk_IBUF_BUFG
+    SLICE_X12Y39         FDCE                                         r  toneGen/count_reg[31]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X12Y39         FDCE (Prop_fdce_C_Q)         0.164     1.611 r  toneGen/count_reg[31]/Q
+                         net (fo=3, routed)           0.149     1.760    toneGen/count_reg[31]
+    SLICE_X12Y39         LUT2 (Prop_lut2_I1_O)        0.045     1.805 r  toneGen/count[28]_i_2__0/O
+                         net (fo=1, routed)           0.000     1.805    toneGen/count[28]_i_2__0_n_0
+    SLICE_X12Y39         CARRY4 (Prop_carry4_S[3]_O[3])
+                                                      0.064     1.869 r  toneGen/count_reg[28]_i_1__0/O[3]
+                         net (fo=1, routed)           0.000     1.869    toneGen/count_reg[28]_i_1__0_n_4
+    SLICE_X12Y39         FDCE                                         r  toneGen/count_reg[31]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         0.414     0.414 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.685     1.099    clk_IBUF
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.029     1.128 r  clk_IBUF_BUFG_inst/O
+                         net (fo=66, routed)          0.834     1.961    toneGen/clk_IBUF_BUFG
+    SLICE_X12Y39         FDCE                                         r  toneGen/count_reg[31]/C
+                         clock pessimism             -0.514     1.447    
+    SLICE_X12Y39         FDCE (Hold_fdce_C_D)         0.134     1.581    toneGen/count_reg[31]
+  -------------------------------------------------------------------
+                         required time                         -1.581    
+                         arrival time                           1.869    
+  -------------------------------------------------------------------
+                         slack                                  0.288    
+
+Slack (MET) :             0.288ns  (arrival time - required time)
+  Source:                 btSpeedGen/count_reg[31]/C
+                            (rising edge-triggered cell FDCE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            btSpeedGen/count_reg[31]/D
+                            (rising edge-triggered cell FDCE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (sys_clk_pin rise@0.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        0.422ns  (logic 0.273ns (64.646%)  route 0.149ns (35.354%))
+  Logic Levels:           2  (CARRY4=1 LUT2=1)
+  Clock Path Skew:        0.000ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.954ns
+    Source Clock Delay      (SCD):    1.442ns
+    Clock Pessimism Removal (CPR):    0.512ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         0.226     0.226 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.631     0.858    clk_IBUF
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.026     0.884 r  clk_IBUF_BUFG_inst/O
+                         net (fo=66, routed)          0.559     1.442    btSpeedGen/clk_IBUF_BUFG
+    SLICE_X12Y31         FDCE                                         r  btSpeedGen/count_reg[31]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X12Y31         FDCE (Prop_fdce_C_Q)         0.164     1.606 r  btSpeedGen/count_reg[31]/Q
+                         net (fo=3, routed)           0.149     1.755    btSpeedGen/count_reg[31]
+    SLICE_X12Y31         LUT2 (Prop_lut2_I1_O)        0.045     1.800 r  btSpeedGen/count[28]_i_2/O
+                         net (fo=1, routed)           0.000     1.800    btSpeedGen/count[28]_i_2_n_0
+    SLICE_X12Y31         CARRY4 (Prop_carry4_S[3]_O[3])
+                                                      0.064     1.864 r  btSpeedGen/count_reg[28]_i_1/O[3]
+                         net (fo=1, routed)           0.000     1.864    btSpeedGen/count_reg[28]_i_1_n_4
+    SLICE_X12Y31         FDCE                                         r  btSpeedGen/count_reg[31]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         0.414     0.414 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.685     1.099    clk_IBUF
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.029     1.128 r  clk_IBUF_BUFG_inst/O
+                         net (fo=66, routed)          0.827     1.954    btSpeedGen/clk_IBUF_BUFG
+    SLICE_X12Y31         FDCE                                         r  btSpeedGen/count_reg[31]/C
+                         clock pessimism             -0.512     1.442    
+    SLICE_X12Y31         FDCE (Hold_fdce_C_D)         0.134     1.576    btSpeedGen/count_reg[31]
+  -------------------------------------------------------------------
+                         required time                         -1.576    
+                         arrival time                           1.864    
+  -------------------------------------------------------------------
+                         slack                                  0.288    
+
+Slack (MET) :             0.288ns  (arrival time - required time)
+  Source:                 toneGen/count_reg[11]/C
+                            (rising edge-triggered cell FDCE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            toneGen/count_reg[11]/D
+                            (rising edge-triggered cell FDCE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (sys_clk_pin rise@0.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        0.422ns  (logic 0.273ns (64.646%)  route 0.149ns (35.354%))
+  Logic Levels:           2  (CARRY4=1 LUT2=1)
+  Clock Path Skew:        0.000ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.957ns
+    Source Clock Delay      (SCD):    1.445ns
+    Clock Pessimism Removal (CPR):    0.512ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         0.226     0.226 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.631     0.858    clk_IBUF
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.026     0.884 r  clk_IBUF_BUFG_inst/O
+                         net (fo=66, routed)          0.562     1.445    toneGen/clk_IBUF_BUFG
+    SLICE_X12Y34         FDCE                                         r  toneGen/count_reg[11]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X12Y34         FDCE (Prop_fdce_C_Q)         0.164     1.609 r  toneGen/count_reg[11]/Q
+                         net (fo=5, routed)           0.149     1.758    toneGen/count_reg[11]
+    SLICE_X12Y34         LUT2 (Prop_lut2_I0_O)        0.045     1.803 r  toneGen/count[8]_i_2__0/O
+                         net (fo=1, routed)           0.000     1.803    toneGen/count[8]_i_2__0_n_0
+    SLICE_X12Y34         CARRY4 (Prop_carry4_S[3]_O[3])
+                                                      0.064     1.867 r  toneGen/count_reg[8]_i_1__0/O[3]
+                         net (fo=1, routed)           0.000     1.867    toneGen/count_reg[8]_i_1__0_n_4
+    SLICE_X12Y34         FDCE                                         r  toneGen/count_reg[11]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         0.414     0.414 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.685     1.099    clk_IBUF
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.029     1.128 r  clk_IBUF_BUFG_inst/O
+                         net (fo=66, routed)          0.830     1.957    toneGen/clk_IBUF_BUFG
+    SLICE_X12Y34         FDCE                                         r  toneGen/count_reg[11]/C
+                         clock pessimism             -0.512     1.445    
+    SLICE_X12Y34         FDCE (Hold_fdce_C_D)         0.134     1.579    toneGen/count_reg[11]
+  -------------------------------------------------------------------
+                         required time                         -1.579    
+                         arrival time                           1.867    
+  -------------------------------------------------------------------
+                         slack                                  0.288    
+
+Slack (MET) :             0.288ns  (arrival time - required time)
+  Source:                 toneGen/count_reg[3]/C
+                            (rising edge-triggered cell FDCE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            toneGen/count_reg[3]/D
+                            (rising edge-triggered cell FDCE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (sys_clk_pin rise@0.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        0.422ns  (logic 0.273ns (64.646%)  route 0.149ns (35.354%))
+  Logic Levels:           2  (CARRY4=1 LUT2=1)
+  Clock Path Skew:        0.000ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.955ns
+    Source Clock Delay      (SCD):    1.443ns
+    Clock Pessimism Removal (CPR):    0.512ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         0.226     0.226 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.631     0.858    clk_IBUF
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.026     0.884 r  clk_IBUF_BUFG_inst/O
+                         net (fo=66, routed)          0.560     1.443    toneGen/clk_IBUF_BUFG
+    SLICE_X12Y32         FDCE                                         r  toneGen/count_reg[3]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X12Y32         FDCE (Prop_fdce_C_Q)         0.164     1.607 r  toneGen/count_reg[3]/Q
+                         net (fo=5, routed)           0.149     1.756    toneGen/count_reg[3]
+    SLICE_X12Y32         LUT2 (Prop_lut2_I1_O)        0.045     1.801 r  toneGen/count[0]_i_2__0/O
+                         net (fo=1, routed)           0.000     1.801    toneGen/count[0]_i_2__0_n_0
+    SLICE_X12Y32         CARRY4 (Prop_carry4_S[3]_O[3])
+                                                      0.064     1.865 r  toneGen/count_reg[0]_i_1__0/O[3]
+                         net (fo=1, routed)           0.000     1.865    toneGen/count_reg[0]_i_1__0_n_4
+    SLICE_X12Y32         FDCE                                         r  toneGen/count_reg[3]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         0.414     0.414 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.685     1.099    clk_IBUF
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.029     1.128 r  clk_IBUF_BUFG_inst/O
+                         net (fo=66, routed)          0.828     1.955    toneGen/clk_IBUF_BUFG
+    SLICE_X12Y32         FDCE                                         r  toneGen/count_reg[3]/C
+                         clock pessimism             -0.512     1.443    
+    SLICE_X12Y32         FDCE (Hold_fdce_C_D)         0.134     1.577    toneGen/count_reg[3]
+  -------------------------------------------------------------------
+                         required time                         -1.577    
+                         arrival time                           1.865    
+  -------------------------------------------------------------------
+                         slack                                  0.288    
+
+Slack (MET) :             0.288ns  (arrival time - required time)
+  Source:                 toneGen/count_reg[7]/C
+                            (rising edge-triggered cell FDCE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            toneGen/count_reg[7]/D
+                            (rising edge-triggered cell FDCE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (sys_clk_pin rise@0.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        0.422ns  (logic 0.273ns (64.646%)  route 0.149ns (35.354%))
+  Logic Levels:           2  (CARRY4=1 LUT2=1)
+  Clock Path Skew:        0.000ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.956ns
+    Source Clock Delay      (SCD):    1.444ns
+    Clock Pessimism Removal (CPR):    0.512ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         0.226     0.226 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.631     0.858    clk_IBUF
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.026     0.884 r  clk_IBUF_BUFG_inst/O
+                         net (fo=66, routed)          0.561     1.444    toneGen/clk_IBUF_BUFG
+    SLICE_X12Y33         FDCE                                         r  toneGen/count_reg[7]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X12Y33         FDCE (Prop_fdce_C_Q)         0.164     1.608 r  toneGen/count_reg[7]/Q
+                         net (fo=5, routed)           0.149     1.757    toneGen/count_reg[7]
+    SLICE_X12Y33         LUT2 (Prop_lut2_I0_O)        0.045     1.802 r  toneGen/count[4]_i_2__0/O
+                         net (fo=1, routed)           0.000     1.802    toneGen/count[4]_i_2__0_n_0
+    SLICE_X12Y33         CARRY4 (Prop_carry4_S[3]_O[3])
+                                                      0.064     1.866 r  toneGen/count_reg[4]_i_1__0/O[3]
+                         net (fo=1, routed)           0.000     1.866    toneGen/count_reg[4]_i_1__0_n_4
+    SLICE_X12Y33         FDCE                                         r  toneGen/count_reg[7]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         0.414     0.414 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.685     1.099    clk_IBUF
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.029     1.128 r  clk_IBUF_BUFG_inst/O
+                         net (fo=66, routed)          0.829     1.956    toneGen/clk_IBUF_BUFG
+    SLICE_X12Y33         FDCE                                         r  toneGen/count_reg[7]/C
+                         clock pessimism             -0.512     1.444    
+    SLICE_X12Y33         FDCE (Hold_fdce_C_D)         0.134     1.578    toneGen/count_reg[7]
+  -------------------------------------------------------------------
+                         required time                         -1.578    
+                         arrival time                           1.866    
+  -------------------------------------------------------------------
+                         slack                                  0.288    
+
+Slack (MET) :             0.288ns  (arrival time - required time)
+  Source:                 btSpeedGen/count_reg[3]/C
+                            (rising edge-triggered cell FDCE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            btSpeedGen/count_reg[3]/D
+                            (rising edge-triggered cell FDCE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (sys_clk_pin rise@0.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        0.422ns  (logic 0.273ns (64.646%)  route 0.149ns (35.354%))
+  Logic Levels:           2  (CARRY4=1 LUT2=1)
+  Clock Path Skew:        0.000ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.947ns
+    Source Clock Delay      (SCD):    1.436ns
+    Clock Pessimism Removal (CPR):    0.511ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         0.226     0.226 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.631     0.858    clk_IBUF
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.026     0.884 r  clk_IBUF_BUFG_inst/O
+                         net (fo=66, routed)          0.553     1.436    btSpeedGen/clk_IBUF_BUFG
+    SLICE_X12Y24         FDCE                                         r  btSpeedGen/count_reg[3]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X12Y24         FDCE (Prop_fdce_C_Q)         0.164     1.600 r  btSpeedGen/count_reg[3]/Q
+                         net (fo=3, routed)           0.149     1.749    btSpeedGen/count_reg[3]
+    SLICE_X12Y24         LUT2 (Prop_lut2_I0_O)        0.045     1.794 r  btSpeedGen/count[0]_i_2/O
+                         net (fo=1, routed)           0.000     1.794    btSpeedGen/count[0]_i_2_n_0
+    SLICE_X12Y24         CARRY4 (Prop_carry4_S[3]_O[3])
+                                                      0.064     1.858 r  btSpeedGen/count_reg[0]_i_1/O[3]
+                         net (fo=1, routed)           0.000     1.858    btSpeedGen/count_reg[0]_i_1_n_4
+    SLICE_X12Y24         FDCE                                         r  btSpeedGen/count_reg[3]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         0.414     0.414 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.685     1.099    clk_IBUF
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.029     1.128 r  clk_IBUF_BUFG_inst/O
+                         net (fo=66, routed)          0.820     1.947    btSpeedGen/clk_IBUF_BUFG
+    SLICE_X12Y24         FDCE                                         r  btSpeedGen/count_reg[3]/C
+                         clock pessimism             -0.511     1.436    
+    SLICE_X12Y24         FDCE (Hold_fdce_C_D)         0.134     1.570    btSpeedGen/count_reg[3]
+  -------------------------------------------------------------------
+                         required time                         -1.570    
+                         arrival time                           1.858    
+  -------------------------------------------------------------------
+                         slack                                  0.288    
+
+Slack (MET) :             0.299ns  (arrival time - required time)
+  Source:                 btSpeedGen/count_reg[19]/C
+                            (rising edge-triggered cell FDCE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            btSpeedGen/count_reg[19]/D
+                            (rising edge-triggered cell FDCE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (sys_clk_pin rise@0.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        0.433ns  (logic 0.273ns (62.999%)  route 0.160ns (37.001%))
+  Logic Levels:           2  (CARRY4=1 LUT2=1)
+  Clock Path Skew:        0.000ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.951ns
+    Source Clock Delay      (SCD):    1.439ns
+    Clock Pessimism Removal (CPR):    0.512ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         0.226     0.226 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.631     0.858    clk_IBUF
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.026     0.884 r  clk_IBUF_BUFG_inst/O
+                         net (fo=66, routed)          0.556     1.439    btSpeedGen/clk_IBUF_BUFG
+    SLICE_X12Y28         FDCE                                         r  btSpeedGen/count_reg[19]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X12Y28         FDCE (Prop_fdce_C_Q)         0.164     1.603 r  btSpeedGen/count_reg[19]/Q
+                         net (fo=5, routed)           0.160     1.763    btSpeedGen/count_reg[19]
+    SLICE_X12Y28         LUT2 (Prop_lut2_I0_O)        0.045     1.808 r  btSpeedGen/count[16]_i_2/O
+                         net (fo=1, routed)           0.000     1.808    btSpeedGen/count[16]_i_2_n_0
+    SLICE_X12Y28         CARRY4 (Prop_carry4_S[3]_O[3])
+                                                      0.064     1.872 r  btSpeedGen/count_reg[16]_i_1/O[3]
+                         net (fo=1, routed)           0.000     1.872    btSpeedGen/count_reg[16]_i_1_n_4
+    SLICE_X12Y28         FDCE                                         r  btSpeedGen/count_reg[19]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         0.414     0.414 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.685     1.099    clk_IBUF
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.029     1.128 r  clk_IBUF_BUFG_inst/O
+                         net (fo=66, routed)          0.824     1.951    btSpeedGen/clk_IBUF_BUFG
+    SLICE_X12Y28         FDCE                                         r  btSpeedGen/count_reg[19]/C
+                         clock pessimism             -0.512     1.439    
+    SLICE_X12Y28         FDCE (Hold_fdce_C_D)         0.134     1.573    btSpeedGen/count_reg[19]
+  -------------------------------------------------------------------
+                         required time                         -1.573    
+                         arrival time                           1.872    
+  -------------------------------------------------------------------
+                         slack                                  0.299    
+
+Slack (MET) :             0.299ns  (arrival time - required time)
+  Source:                 btSpeedGen/count_reg[15]/C
+                            (rising edge-triggered cell FDCE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            btSpeedGen/count_reg[15]/D
+                            (rising edge-triggered cell FDCE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (sys_clk_pin rise@0.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        0.433ns  (logic 0.273ns (62.999%)  route 0.160ns (37.001%))
+  Logic Levels:           2  (CARRY4=1 LUT2=1)
+  Clock Path Skew:        0.000ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.950ns
+    Source Clock Delay      (SCD):    1.439ns
+    Clock Pessimism Removal (CPR):    0.511ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         0.226     0.226 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.631     0.858    clk_IBUF
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.026     0.884 r  clk_IBUF_BUFG_inst/O
+                         net (fo=66, routed)          0.556     1.439    btSpeedGen/clk_IBUF_BUFG
+    SLICE_X12Y27         FDCE                                         r  btSpeedGen/count_reg[15]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X12Y27         FDCE (Prop_fdce_C_Q)         0.164     1.603 r  btSpeedGen/count_reg[15]/Q
+                         net (fo=5, routed)           0.160     1.763    btSpeedGen/count_reg[15]
+    SLICE_X12Y27         LUT2 (Prop_lut2_I0_O)        0.045     1.808 r  btSpeedGen/count[12]_i_2/O
+                         net (fo=1, routed)           0.000     1.808    btSpeedGen/count[12]_i_2_n_0
+    SLICE_X12Y27         CARRY4 (Prop_carry4_S[3]_O[3])
+                                                      0.064     1.872 r  btSpeedGen/count_reg[12]_i_1/O[3]
+                         net (fo=1, routed)           0.000     1.872    btSpeedGen/count_reg[12]_i_1_n_4
+    SLICE_X12Y27         FDCE                                         r  btSpeedGen/count_reg[15]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         0.414     0.414 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.685     1.099    clk_IBUF
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.029     1.128 r  clk_IBUF_BUFG_inst/O
+                         net (fo=66, routed)          0.823     1.950    btSpeedGen/clk_IBUF_BUFG
+    SLICE_X12Y27         FDCE                                         r  btSpeedGen/count_reg[15]/C
+                         clock pessimism             -0.511     1.439    
+    SLICE_X12Y27         FDCE (Hold_fdce_C_D)         0.134     1.573    btSpeedGen/count_reg[15]
+  -------------------------------------------------------------------
+                         required time                         -1.573    
+                         arrival time                           1.872    
+  -------------------------------------------------------------------
+                         slack                                  0.299    
+
+Slack (MET) :             0.299ns  (arrival time - required time)
+  Source:                 toneGen/count_reg[23]/C
+                            (rising edge-triggered cell FDCE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            toneGen/count_reg[23]/D
+                            (rising edge-triggered cell FDCE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (sys_clk_pin rise@0.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        0.433ns  (logic 0.273ns (62.989%)  route 0.160ns (37.011%))
+  Logic Levels:           2  (CARRY4=1 LUT2=1)
+  Clock Path Skew:        0.000ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.959ns
+    Source Clock Delay      (SCD):    1.446ns
+    Clock Pessimism Removal (CPR):    0.513ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         0.226     0.226 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.631     0.858    clk_IBUF
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.026     0.884 r  clk_IBUF_BUFG_inst/O
+                         net (fo=66, routed)          0.563     1.446    toneGen/clk_IBUF_BUFG
+    SLICE_X12Y37         FDCE                                         r  toneGen/count_reg[23]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X12Y37         FDCE (Prop_fdce_C_Q)         0.164     1.610 r  toneGen/count_reg[23]/Q
+                         net (fo=4, routed)           0.160     1.771    toneGen/count_reg[23]
+    SLICE_X12Y37         LUT2 (Prop_lut2_I0_O)        0.045     1.816 r  toneGen/count[20]_i_2__0/O
+                         net (fo=1, routed)           0.000     1.816    toneGen/count[20]_i_2__0_n_0
+    SLICE_X12Y37         CARRY4 (Prop_carry4_S[3]_O[3])
+                                                      0.064     1.880 r  toneGen/count_reg[20]_i_1__0/O[3]
+                         net (fo=1, routed)           0.000     1.880    toneGen/count_reg[20]_i_1__0_n_4
+    SLICE_X12Y37         FDCE                                         r  toneGen/count_reg[23]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         0.414     0.414 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.685     1.099    clk_IBUF
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.029     1.128 r  clk_IBUF_BUFG_inst/O
+                         net (fo=66, routed)          0.832     1.959    toneGen/clk_IBUF_BUFG
+    SLICE_X12Y37         FDCE                                         r  toneGen/count_reg[23]/C
+                         clock pessimism             -0.513     1.446    
+    SLICE_X12Y37         FDCE (Hold_fdce_C_D)         0.134     1.580    toneGen/count_reg[23]
+  -------------------------------------------------------------------
+                         required time                         -1.580    
+                         arrival time                           1.880    
+  -------------------------------------------------------------------
+                         slack                                  0.299    
+
+Slack (MET) :             0.299ns  (arrival time - required time)
+  Source:                 toneGen/count_reg[27]/C
+                            (rising edge-triggered cell FDCE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            toneGen/count_reg[27]/D
+                            (rising edge-triggered cell FDCE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (sys_clk_pin rise@0.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        0.433ns  (logic 0.273ns (62.989%)  route 0.160ns (37.011%))
+  Logic Levels:           2  (CARRY4=1 LUT2=1)
+  Clock Path Skew:        0.000ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.961ns
+    Source Clock Delay      (SCD):    1.447ns
+    Clock Pessimism Removal (CPR):    0.514ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         0.226     0.226 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.631     0.858    clk_IBUF
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.026     0.884 r  clk_IBUF_BUFG_inst/O
+                         net (fo=66, routed)          0.564     1.447    toneGen/clk_IBUF_BUFG
+    SLICE_X12Y38         FDCE                                         r  toneGen/count_reg[27]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X12Y38         FDCE (Prop_fdce_C_Q)         0.164     1.611 r  toneGen/count_reg[27]/Q
+                         net (fo=4, routed)           0.160     1.772    toneGen/count_reg[27]
+    SLICE_X12Y38         LUT2 (Prop_lut2_I1_O)        0.045     1.817 r  toneGen/count[24]_i_2__0/O
+                         net (fo=1, routed)           0.000     1.817    toneGen/count[24]_i_2__0_n_0
+    SLICE_X12Y38         CARRY4 (Prop_carry4_S[3]_O[3])
+                                                      0.064     1.881 r  toneGen/count_reg[24]_i_1__0/O[3]
+                         net (fo=1, routed)           0.000     1.881    toneGen/count_reg[24]_i_1__0_n_4
+    SLICE_X12Y38         FDCE                                         r  toneGen/count_reg[27]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         0.414     0.414 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.685     1.099    clk_IBUF
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.029     1.128 r  clk_IBUF_BUFG_inst/O
+                         net (fo=66, routed)          0.834     1.961    toneGen/clk_IBUF_BUFG
+    SLICE_X12Y38         FDCE                                         r  toneGen/count_reg[27]/C
+                         clock pessimism             -0.514     1.447    
+    SLICE_X12Y38         FDCE (Hold_fdce_C_D)         0.134     1.581    toneGen/count_reg[27]
+  -------------------------------------------------------------------
+                         required time                         -1.581    
+                         arrival time                           1.881    
+  -------------------------------------------------------------------
+                         slack                                  0.299    
+
+
+
+
+
+Pulse Width Checks
+--------------------------------------------------------------------------------------
+Clock Name:         sys_clk_pin
+Waveform(ns):       { 0.000 5.000 }
+Period(ns):         10.000
+Sources:            { clk }
+
+Check Type        Corner  Lib Pin  Reference Pin  Required(ns)  Actual(ns)  Slack(ns)  Location       Pin
+Min Period        n/a     BUFG/I   n/a            2.155         10.000      7.845      BUFGCTRL_X0Y0  clk_IBUF_BUFG_inst/I
+Min Period        n/a     FDCE/C   n/a            1.000         10.000      9.000      SLICE_X12Y24   btSpeedGen/count_reg[0]/C
+Min Period        n/a     FDCE/C   n/a            1.000         10.000      9.000      SLICE_X12Y26   btSpeedGen/count_reg[10]/C
+Min Period        n/a     FDCE/C   n/a            1.000         10.000      9.000      SLICE_X12Y26   btSpeedGen/count_reg[11]/C
+Min Period        n/a     FDCE/C   n/a            1.000         10.000      9.000      SLICE_X12Y27   btSpeedGen/count_reg[12]/C
+Min Period        n/a     FDCE/C   n/a            1.000         10.000      9.000      SLICE_X12Y27   btSpeedGen/count_reg[13]/C
+Min Period        n/a     FDCE/C   n/a            1.000         10.000      9.000      SLICE_X12Y27   btSpeedGen/count_reg[14]/C
+Min Period        n/a     FDCE/C   n/a            1.000         10.000      9.000      SLICE_X12Y27   btSpeedGen/count_reg[15]/C
+Min Period        n/a     FDCE/C   n/a            1.000         10.000      9.000      SLICE_X12Y28   btSpeedGen/count_reg[16]/C
+Min Period        n/a     FDCE/C   n/a            1.000         10.000      9.000      SLICE_X12Y28   btSpeedGen/count_reg[17]/C
+Low Pulse Width   Slow    FDCE/C   n/a            0.500         5.000       4.500      SLICE_X12Y35   toneGen/count_reg[12]/C
+Low Pulse Width   Slow    FDCE/C   n/a            0.500         5.000       4.500      SLICE_X12Y35   toneGen/count_reg[13]/C
+Low Pulse Width   Slow    FDCE/C   n/a            0.500         5.000       4.500      SLICE_X12Y35   toneGen/count_reg[14]/C
+Low Pulse Width   Slow    FDCE/C   n/a            0.500         5.000       4.500      SLICE_X12Y35   toneGen/count_reg[15]/C
+Low Pulse Width   Slow    FDCE/C   n/a            0.500         5.000       4.500      SLICE_X12Y36   toneGen/count_reg[16]/C
+Low Pulse Width   Slow    FDCE/C   n/a            0.500         5.000       4.500      SLICE_X12Y36   toneGen/count_reg[17]/C
+Low Pulse Width   Slow    FDCE/C   n/a            0.500         5.000       4.500      SLICE_X12Y36   toneGen/count_reg[18]/C
+Low Pulse Width   Slow    FDCE/C   n/a            0.500         5.000       4.500      SLICE_X12Y36   toneGen/count_reg[19]/C
+Low Pulse Width   Slow    FDCE/C   n/a            0.500         5.000       4.500      SLICE_X12Y37   toneGen/count_reg[20]/C
+Low Pulse Width   Slow    FDCE/C   n/a            0.500         5.000       4.500      SLICE_X12Y37   toneGen/count_reg[21]/C
+High Pulse Width  Slow    FDCE/C   n/a            0.500         5.000       4.500      SLICE_X12Y24   btSpeedGen/count_reg[0]/C
+High Pulse Width  Slow    FDCE/C   n/a            0.500         5.000       4.500      SLICE_X12Y24   btSpeedGen/count_reg[1]/C
+High Pulse Width  Slow    FDCE/C   n/a            0.500         5.000       4.500      SLICE_X12Y29   btSpeedGen/count_reg[20]/C
+High Pulse Width  Slow    FDCE/C   n/a            0.500         5.000       4.500      SLICE_X12Y29   btSpeedGen/count_reg[21]/C
+High Pulse Width  Slow    FDCE/C   n/a            0.500         5.000       4.500      SLICE_X12Y29   btSpeedGen/count_reg[22]/C
+High Pulse Width  Slow    FDCE/C   n/a            0.500         5.000       4.500      SLICE_X12Y29   btSpeedGen/count_reg[23]/C
+High Pulse Width  Slow    FDCE/C   n/a            0.500         5.000       4.500      SLICE_X12Y30   btSpeedGen/count_reg[24]/C
+High Pulse Width  Slow    FDCE/C   n/a            0.500         5.000       4.500      SLICE_X12Y30   btSpeedGen/count_reg[25]/C
+High Pulse Width  Slow    FDCE/C   n/a            0.500         5.000       4.500      SLICE_X12Y30   btSpeedGen/count_reg[26]/C
+High Pulse Width  Slow    FDCE/C   n/a            0.500         5.000       4.500      SLICE_X12Y30   btSpeedGen/count_reg[27]/C
+
+
+
